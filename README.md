@@ -12,7 +12,7 @@ Watch 2D and 3D movies on a Mac or in VR. **macOS 13+**
 
 # NOTES
 
-**Audio can become crackly on Rift Audio during playback.** Press **M**, press **both triggers** in movie mode, or click **Reset audio**. If it persists, switch macOS Sound output to **MacBook speakers**, then back to **Rift Audio**. The reset is a workaround.
+**Audio can become crackly on Rift Audio during playback.** In movie mode, press **M**, click **Reset audio**, or press **LB + RB** together on the 8BitDo Ultimate 2C Wireless. Other supported gamepads and VR controllers use **both triggers**. If it persists, switch macOS Sound output to **MacBook speakers**, then back to **Rift Audio**. The reset is a workaround.
 
 **Desktop controls** — Left stick moves the pointer. Right stick pans. Right trigger left-clicks and drags, left trigger right-clicks. Hold a shoulder button and move the right stick to scroll. D-pad up/down zooms. R3 resets the view.
 
