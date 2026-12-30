@@ -1,14 +1,14 @@
-# Download VRMac 0.4.5
+# Download VRMac 0.4.6
 
 **macOS 13 or later** · [VRMac website](https://eslab.click/vrmac)
 
 | Mac | Emerald Softlab | GitHub backup |
 | --- | --- | --- |
-| Apple silicon · MetalVR, Desktop and stereo playback | [Download DMG](https://eslab.click/downloads/VRMac-0.4.5-mac-arm64.dmg) | [Backup DMG](https://github.com/ErinSteph/VRMac/raw/main/backups/0.4.5/VRMac-0.4.5-mac-arm64.dmg) |
-| Intel · 2D and stereo displays | [Download DMG](https://eslab.click/downloads/VRMac-0.4.5-mac-x64.dmg) | [Backup DMG](https://github.com/ErinSteph/VRMac/raw/main/backups/0.4.5/VRMac-0.4.5-mac-x64.dmg) |
+| Apple silicon · MetalVR, Desktop and stereo playback | [Download DMG](https://eslab.click/downloads/VRMac-0.4.6-mac-arm64.dmg) | [Backup DMG](https://github.com/ErinSteph/VRMac/raw/main/backups/0.4.6/VRMac-0.4.6-mac-arm64.dmg) |
+| Intel · 2D and stereo displays | [Download DMG](https://eslab.click/downloads/VRMac-0.4.6-mac-x64.dmg) | [Backup DMG](https://github.com/ErinSteph/VRMac/raw/main/backups/0.4.6/VRMac-0.4.6-mac-x64.dmg) |
 
 Open the disk image and drag **VRMac** to Applications. These test builds use local signatures and lack Apple notarization. VRMac checks for updates on launch.
 
-[SHA-256 checksums](https://eslab.click/downloads/VRMac-SHA256SUMS-0.4.5.txt) · [Backup checksums](https://github.com/ErinSteph/VRMac/blob/main/backups/0.4.5/VRMac-SHA256SUMS-0.4.5.txt)
+[SHA-256 checksums](https://eslab.click/downloads/VRMac-SHA256SUMS-0.4.6.txt) · [Backup checksums](https://github.com/ErinSteph/VRMac/blob/main/backups/0.4.6/VRMac-SHA256SUMS-0.4.6.txt)
 
-[FFmpeg source and relinking files](https://eslab.click/downloads/VRMac-0.4.5-FFmpeg.zip) · [Backup](https://github.com/ErinSteph/VRMac/raw/main/backups/0.4.5/VRMac-0.4.5-FFmpeg.zip)
+[FFmpeg source and relinking files](https://eslab.click/downloads/VRMac-0.4.6-FFmpeg.zip) · [Backup](https://github.com/ErinSteph/VRMac/raw/main/backups/0.4.6/VRMac-0.4.6-FFmpeg.zip)

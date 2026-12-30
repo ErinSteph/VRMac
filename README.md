@@ -4,9 +4,9 @@ Watch 2D and 3D movies on a Mac or in VR. **macOS 13+**
 <img width="600" src="https://github.com/user-attachments/assets/e0a62118-8783-4003-b474-f95b6041601c" />
 <img width="300" src="https://github.com/user-attachments/assets/cc8132eb-321c-471e-95bb-c300380638ac" />
 
-[Apple silicon download](https://eslab.click/downloads/VRMac-0.4.5-mac-arm64.dmg) 
+[Apple silicon download](https://eslab.click/downloads/VRMac-0.4.6-mac-arm64.dmg) 
 
-[Intel download](https://eslab.click/downloads/VRMac-0.4.5-mac-x64.dmg)
+[Intel download](https://eslab.click/downloads/VRMac-0.4.6-mac-x64.dmg)
 
 - **Apple silicon** — MetalVR, head tracking and Desktop mode.
 - **Intel** — 2D and stereo display output.
