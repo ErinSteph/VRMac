@@ -1,8 +1,12 @@
 # VRMac
 
 Watch 2D and 3D movies on a Mac or in VR. **macOS 13+**
+<img width="600" src="https://github.com/user-attachments/assets/e0a62118-8783-4003-b474-f95b6041601c" />
+<img width="300" src="https://github.com/user-attachments/assets/cc8132eb-321c-471e-95bb-c300380638ac" />
 
-[Apple silicon](https://eslab.click/downloads/VRMac-0.4.0-mac-arm64.dmg) · [Intel](https://eslab.click/downloads/VRMac-0.4.0-mac-x64.dmg) · [Backup downloads and checksums](DOWNLOAD.md)
+[Apple silicon download](https://eslab.click/downloads/VRMac-0.4.0-mac-arm64.dmg) 
+
+[Intel download](https://eslab.click/downloads/VRMac-0.4.0-mac-x64.dmg)
 
 - **Apple silicon** — MetalVR, head tracking and Desktop mode.
 - **Intel** — 2D and stereo display output.
@@ -12,7 +16,7 @@ Watch 2D and 3D movies on a Mac or in VR. **macOS 13+**
 
 # NOTES
 
-**Audio can become crackly on Rift Audio during playback.** In movie mode, press **M**, click **Reset audio**, or press **LB + RB** together on the 8BitDo Ultimate 2C Wireless. Other supported gamepads and VR controllers use **both triggers**. If it persists, switch macOS Sound output to **MacBook speakers**, then back to **Rift Audio**. The reset is a workaround.
+**Audio can become crackly on Rift Audio during playback.** Press **M**, press **both shoulder buttons** in movie mode, or click **Reset audio**. This rapidly switches macOS Sound output to **MacBook speakers**, then back to **Rift Audio**. The reset is a workaround.
 
 **Desktop controls** — Left stick moves the pointer. Right stick pans. Right trigger left-clicks and drags, left trigger right-clicks. Hold a shoulder button and move the right stick to scroll. D-pad up/down zooms. R3 resets the view.
 
